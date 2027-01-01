@@ -22,7 +22,6 @@ provider "aws" {
     tags = {
       owner        = "data-team"
       project      = "launchproof-demo"
-      "aws-apn-id" = "ra-zpet4topku2mg"
     }
   }
 }
