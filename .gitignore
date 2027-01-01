@@ -1,0 +1,9 @@
+__pycache__/
+.terraform/
+*.bin
+.terraform.lock.hcl
+.pytest_cache/
+*.tfstate
+*.tfstate.*
+plan.json
+*.tfplan

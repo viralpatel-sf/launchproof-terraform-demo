@@ -1,0 +1,23 @@
+# Calls the shared LaunchProof workflow. Keep the file name and the workflow name.
+name: LaunchProof watch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_run:
+    workflows: [LaunchProof]
+    types: [completed]
+
+# The most any job may use. Each job inside takes only what it needs.
+permissions:
+  contents: write # setup pushes a branch
+  pull-requests: write
+  id-token: write
+  actions: write # override repeats the check
+
+jobs:
+  launchproof:
+    uses: viralpatel-sf/launchproof-test/.github/workflows/client.yml@01b910b691719f4127a9d710271fb59ecee55d34 # same code as v1.0.0
+    with:
+      command: watch
+      terraform-directory: infra

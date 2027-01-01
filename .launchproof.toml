@@ -1,0 +1,7 @@
+# Links this project to its deal (Partner Central Sandbox).
+[workspaces.default]
+opportunity_id = "O16671244"
+customer_account_id = "631259293984"
+deal_owner = "viralpatel-sf"
+deal_name = "LaunchProof demo"
+# revenue_id is added by the setup job.
