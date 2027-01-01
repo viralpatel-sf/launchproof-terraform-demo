@@ -1,6 +1,7 @@
 # Links this project to its deal (Partner Central Sandbox).
 [workspaces.default]
 opportunity_id = "O16671244"
+revenue_id = "ra-zpet4topku2mg"
 customer_account_id = "631259293984"
 deal_owner = "viralpatel-sf"
 deal_name = "LaunchProof demo"
